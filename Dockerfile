@@ -1,18 +1,19 @@
 FROM python:3.12-slim
 
-LABEL maintainer="Your Name <your.email@example.com>"
+LABEL maintainer="anrulev"
 LABEL description="Telegram bot for Fail2Ban monitoring and notifications"
-LABEL version="1.0"
+LABEL version="1.0.0"
 
 WORKDIR /app
 
 # Установка зависимостей
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt && \
-    pip install --no-cache-dir --upgrade pip
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements.txt
 
 # Копирование кода бота
 COPY fail2ban-telegram-bot.py .
+COPY version.py .
 
 # Создание директорий для логов
 RUN mkdir -p /var/log /app/logs && touch /var/log/fail2ban.log && \
