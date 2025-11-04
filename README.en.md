@@ -1,8 +1,10 @@
 # Fail2Ban Telegram Bot
 
-[![Язык-Русский](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-green?logo=google-translate&style=flat)](README.md) ![Language-English](https://img.shields.io/badge/Language-English-lightgrey?logo=google-translate&style=flat)
+[![Язык-Русский](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-green?logo=google-translate&style=flat)](README.md) ![Language-English](https://img.shields.io/badge/Language-English-lightgrey?logo=google-translate&style=flat) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Bot for monitoring Fail2Ban and sending ban notifications to Telegram.
+
+> 📖 **[Detailed Installation Guide for Dedicated Servers](INSTALLATION.en.md)**
 
 ## Features
 
@@ -18,6 +20,10 @@ Bot for monitoring Fail2Ban and sending ban notifications to Telegram.
 - Docker and Docker Compose (to run in a container)
 - Fail2Ban installed and configured on the host system
 - Telegram bot token and chat ID for notifications
+
+## Quick Start
+
+This is a brief guide for experienced users. **For detailed step-by-step instructions** with all dependencies installation on a dedicated server, see **[INSTALLATION.en.md](INSTALLATION.en.md)**.
 
 ## Installation and Run
 
@@ -238,6 +244,12 @@ Then start again:
 docker-compose up -d
 ```
 
+## Documentation
+
+- **[Detailed Installation Guide](INSTALLATION.en.md)** - Step-by-step installation guide for dedicated servers
+- **[Инструкция по установке (на русском)](INSTALLATION.md)** - Подробная пошаговая инструкция
+- **[MIT License](LICENSE)** - Terms of use
+
 <details>
   <summary>For maintainers</summary>
 
@@ -248,4 +260,4 @@ docker-compose up -d
 
 ## License
 
-MIT
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
